@@ -1,0 +1,505 @@
+/* =========================
+   RESET & BASE STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f8fc;
+    color: #182230;
+    min-height: 100vh;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 24px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #182230;
+}
+
+.logo-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #635bff;
+    color: white;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.nav-link:hover {
+    color: #635bff;
+}
+
+/* =========================
+   PRICING SECTION
+========================= */
+
+.pricing-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 55px 25px 45px;
+}
+
+.heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: #635bff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.heading h1 {
+    font-size: 48px;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.heading h1 span {
+    color: #635bff;
+}
+
+.heading p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* =========================
+   BILLING TOGGLE
+========================= */
+
+.billing-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #e9ecf5;
+    padding: 6px;
+    border-radius: 14px;
+    width: fit-content;
+    margin: 0 auto 55px;
+}
+
+.billing-btn {
+    border: none;
+    background: transparent;
+    color: #64748b;
+    padding: 12px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.25s ease;
+}
+
+.billing-btn.active {
+    background: white;
+    color: #635bff;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.billing-btn:hover {
+    color: #635bff;
+}
+
+.save-badge {
+    color: #047857;
+    background: #d1fae5;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 8px 10px;
+    border-radius: 20px;
+    margin-right: 5px;
+}
+
+/* =========================
+   PRICING GRID
+========================= */
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* =========================
+   CARD DESIGN
+========================= */
+
+.card {
+    position: relative;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 22px;
+    padding: 30px 26px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.15);
+}
+
+.card h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.plan-description {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.plan-icon {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.starter-icon {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+.pro-icon {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.team-icon {
+    background: #d1fae5;
+    color: #047857;
+}
+
+/* =========================
+   POPULAR CARD
+========================= */
+
+.popular-card {
+    border: 2px solid #635bff;
+    transform: scale(1.03);
+    box-shadow: 0 15px 40px rgba(99, 91, 255, 0.12);
+}
+
+.popular-card:hover {
+    transform: scale(1.03) translateY(-6px);
+}
+
+.popular-ribbon {
+    position: absolute;
+    top: 18px;
+    right: -36px;
+    transform: rotate(45deg);
+    background: #635bff;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 8px 38px;
+}
+
+/* =========================
+   BEST VALUE BADGE
+========================= */
+
+.best-value-ribbon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #d1fae5;
+    color: #047857;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 10px 16px;
+    border-bottom-right-radius: 14px;
+}
+
+/* =========================
+   PRICES
+========================= */
+
+.price-box {
+    margin: 28px 0 22px;
+}
+
+.price-line {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.currency {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.price {
+    font-size: 43px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.unit {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.plan-button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.25s ease;
+}
+
+.starter-button {
+    background: #f1f5f9;
+    color: #334155;
+}
+
+.starter-button:hover {
+    background: #e2e8f0;
+}
+
+.pro-button {
+    background: #635bff;
+    color: white;
+}
+
+.pro-button:hover {
+    background: #4f46e5;
+}
+
+.team-button {
+    background: #182230;
+    color: white;
+}
+
+.team-button:hover {
+    background: #334155;
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.features {
+    margin-top: 30px;
+}
+
+.features h3 {
+    font-size: 13px;
+    color: #475569;
+    margin-bottom: 18px;
+}
+
+.features ul {
+    list-style: none;
+}
+
+.features li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #475569;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #ecfdf5;
+    color: #059669;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* =========================
+   BOTTOM NOTE
+========================= */
+
+.bottom-note {
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 45px;
+}
+
+.bottom-note span {
+    color: #059669;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 1px solid #e2e8f0;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 800px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin: auto;
+    }
+
+    /* Put popular plan first on mobile */
+    .popular-card {
+        order: -1;
+        transform: none;
+    }
+
+    .popular-card:hover {
+        transform: translateY(-6px);
+    }
+
+    .heading h1 {
+        font-size: 38px;
+    }
+
+    .billing-toggle {
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 18px 20px;
+    }
+
+    .pricing-section {
+        padding: 35px 16px;
+    }
+
+    .heading h1 {
+        font-size: 32px;
+    }
+
+    .heading p {
+        font-size: 14px;
+    }
+
+    .card {
+        padding: 27px 20px;
+    }
+
+    .price {
+        font-size: 38px;
+    }
+
+    .billing-btn {
+        padding: 10px 15px;
+    }
+
+    .save-badge {
+        font-size: 10px;
+    }
+}
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #312e81;
+    outline-offset: 4px;
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .card:hover,
+    .popular-card:hover {
+        transform: none;
+    }
+}
